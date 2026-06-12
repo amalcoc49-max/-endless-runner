@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DASH — Endless Runner 🏃
 
 A fast-paced, mobile-friendly endless runner game built with vanilla HTML5 Canvas, CSS, and JavaScript. No libraries, no build tools — just open and play.
@@ -41,3 +42,6 @@ Or open `index.html` directly in any browser.
 ## License
 
 MIT — free to use, modify, and share.
+=======
+# -endless-runner
+>>>>>>> 9d2ead3a918e208a17330bce0ae2bc329949692f
